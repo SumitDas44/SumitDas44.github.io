@@ -52,35 +52,7 @@ Want to learn more about Jekyll? Check out [this tutorial](https://www.taniarasc
 ## Table Of Contents
 -->
 <!--ts-->
-<!--
-- [al-folio](#al-folio)
-  - [Getting started](#getting-started)
-  - [Table Of Contents](#table-of-contents)
-  - [Installing and Deploying](#installing-and-deploying)
-  - [Customizing](#customizing)
-  - [Plugin Ecosystem](#plugin-ecosystem)
-  - [Using AI Agents](#using-ai-agents)
-    - [Codex](#codex)
-    - [Claude](#claude)
-    - [Copilot And Other Agents](#copilot-and-other-agents)
-  - [Documentation](#documentation)
-  - [Features](#features)
-    - [Light and dark mode](#light-and-dark-mode)
-    - [The pages you get out of the box](#the-pages-you-get-out-of-the-box)
-    - [Writing](#writing)
-    - [GitHub repositories and stats](#github-repositories-and-stats)
-  - [User community](#user-community)
-  - [Lighthouse PageSpeed Insights](#lighthouse-pagespeed-insights)
-    - [Desktop](#desktop)
-    - [Mobile](#mobile)
-  - [FAQ](#faq)
-  - [Contributing](#contributing)
-    - [Code quality checks](#code-quality-checks)
-    - [Maintainers](#maintainers)
-    - [All Contributors](#all-contributors)
-  - [Star History](#star-history)
-  - [License](#license)
--->
+
 <!--te-->
 <!--
 ## Installing and Deploying
