@@ -1,3 +1,4 @@
+<!--
 # al-folio
 
 <div align="center">
@@ -46,11 +47,12 @@ When creating your own website with al-folio, you have two options:
 For quick setup, see [docs/QUICKSTART.md](docs/QUICKSTART.md).
 
 Want to learn more about Jekyll? Check out [this tutorial](https://www.taniarascia.com/make-a-static-website-with-jekyll/). Why Jekyll? Read [Andrej Karpathy's blog post](https://karpathy.github.io/2014/07/01/switching-to-jekyll/)! Why write a blog? Read [Rachel Thomas blog post](https://medium.com/@racheltho/why-you-yes-you-should-blog-7d2544ac1045).
-
+-->
+<!--
 ## Table Of Contents
-
+-->
 <!--ts-->
-
+<!--
 - [al-folio](#al-folio)
   - [Getting started](#getting-started)
   - [Table Of Contents](#table-of-contents)
@@ -78,9 +80,9 @@ Want to learn more about Jekyll? Check out [this tutorial](https://www.taniarasc
     - [All Contributors](#all-contributors)
   - [Star History](#star-history)
   - [License](#license)
-
+-->
 <!--te-->
-
+<!--
 ## Installing and Deploying
 
 For installation and deployment details please refer to [docs/INSTALL.md](docs/INSTALL.md).
@@ -287,10 +289,11 @@ CI runs the following on every pull request:
 ### Maintainers
 
 Our most active contributors are welcome to join the maintainers team. If you are interested, please reach out!
-
+-->
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
 <!-- prettier-ignore-start -->
 <!-- markdownlint-disable -->
+<!--
 <table>
   <tbody>
     <tr>
@@ -301,12 +304,12 @@ Our most active contributors are welcome to join the maintainers team. If you ar
     </tr>
   </tbody>
 </table>
-
+-->
 <!-- markdownlint-restore -->
 <!-- prettier-ignore-end -->
 
 <!-- ALL-CONTRIBUTORS-LIST:END -->
-
+<!--
 ### All Contributors
 
 <a href="https://contrib.rocks">
@@ -330,3 +333,4 @@ Our most active contributors are welcome to join the maintainers team. If you ar
 al-folio is available as open source under the terms of the [MIT License](https://github.com/alshedivat/al-folio/blob/main/LICENSE).
 
 Originally, **al-folio** was based on the [\*folio theme](https://github.com/bogoli/-folio) (published by [Lia Bogoev](https://liabogoev.com) and under the MIT license). Since then, it got a full re-write of the styles and many additional cool features.
+-->
